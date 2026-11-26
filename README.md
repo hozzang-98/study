@@ -4,7 +4,7 @@
 
 | 폴더 | 내용 | 언어 | 개수 |
 |---|---|---|---|
-| `프로그래머스/0~5` | 레벨별 풀이. [프로그래머스 허브](https://github.com/Wonjun-Kim/programmers-hub) 확장이 제출마다 자동 생성 (문제 README + 코드) | Python | 418 |
+| `프로그래머스/0~5` | 레벨별 풀이. 프로그래머스 허브 브라우저 확장이 제출마다 자동 생성 (문제 README + 코드) | Python | 418 |
 | `프로그래머스/노트` | 허브 도입 전 직접 풀던 노트. 노트북에서 코드만 추출했다 | Python | 134 |
 | `LeetCode/sql` | LeetCode SQL 50 등 | SQL | 69 |
 | `LeetCode/algorithm` | | Python | 4 |
