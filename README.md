@@ -1,6 +1,10 @@
 # Study
 
-코딩 테스트·SQL 문제 풀이 기록. 플랫폼별 폴더 하나, 문제 하나당 파일 하나.
+코딩 테스트·SQL 문제 풀이와 학습용 노트북 모음.
+
+## 문제 풀이
+
+플랫폼별 폴더 하나, 문제 하나당 파일 하나.
 
 | 폴더 | 내용 | 언어 | 개수 |
 |---|---|---|---|
@@ -11,6 +15,16 @@
 | `SolveSQL` | 데이터셋별 폴더 (olist, GA, TIPS …) | SQL | 56 |
 | `HackerRank` | SQL 트랙 | SQL | 31 |
 | `백준` | 티어별 폴더 | Python | 4 |
+
+## 학습 노트·소규모 실습
+
+독립 레포였다가 2026-11에 여기로 합쳤다. 커밋 히스토리는 subtree로 가져와 보존돼 있다.
+
+| 폴더 | 내용 | 이전 레포 |
+|---|---|---|
+| `dl-practice/` | 딥러닝 강의 실습 노트북 18개 (CNN·RNN·전이학습·RAG) | DL |
+| `projects/stock-prediction/` | Bi-LSTM / CNN+Bi-LSTM 주가 수익률 예측 + 백테스트 | Stock_Prediction |
+| `projects/search-speed-anova/` | 검색 엔진별 검색 속도 이원배치 분산분석 | SearchSpeed_SearchEngine |
 
 ## 메모
 
